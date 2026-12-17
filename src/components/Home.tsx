@@ -18,7 +18,7 @@ export default function Home(){
     <div className="hero-buttons"><Link className="btn btn-gold" to="/manual/1">Iniciar formação <span aria-hidden="true">↗</span></Link><Link className="btn btn-outline" to="/eventos">Explorar eventos <span aria-hidden="true">↗</span></Link></div>
     <div className="hero-footnote"><span className="pulse-dot"/> CENTRAL DE ORIENTAÇÃO DA ALIANÇA <span className="hero-separator"/> LEITURA LIVRE</div>
    </div>
-   <div className="hero-insignia" aria-hidden="true"><div className="insignia-circle"><span>G.O.E</span><small>166 / COMMAND</small></div><p>UNIÃO · COMPROMISSO · EVOLUÇÃO</p></div>
+   <div className="hero-insignia" aria-hidden="true"><div className="insignia-circle"><span>G.O.E</span><small>166 / COMMAND</small><img className="goe-hero-logo" src={`${import.meta.env.BASE_URL}goe-logo.webp`} alt="" onError={e=>{e.currentTarget.hidden=true}}/></div><p>UNIÃO · COMPROMISSO · EVOLUÇÃO</p></div>
   </section>
   <section className="quote-band reveal" aria-label="Compromisso da GOE">
    <span className="section-index">NOSSA ESSÊNCIA</span>
