@@ -7,11 +7,11 @@ Portal institucional independente da GOE, aliança do **Police Chief / Estado 16
 Site aberto, sem login, área de membros, banco de dados ou PWA. Inclui:
 
 - Home cinematográfica e responsiva, com emblema provisório feito em CSS;
-- Academia com **8 capítulos** e tópicos em páginas dedicadas;
+- Academia com **4 capítulos** de formação e **4 manuais de eventos** em uma biblioteca separada;
 - Infográficos esquemáticos dos quatro eventos e do desenvolvimento;
-- Indicadores de leitura, checklist diário e calculadora de aceleradores;
+- Indicadores de leitura, rotina diária dentro do manual, calculadora de aceleradores e conversor de fusos;
 - Pesquisa de capítulos, regras vigentes do Estado 166 e FAQ;
-- Progressão e checklist salvos **somente neste navegador** (LocalStorage).
+- Progressão salva **somente neste navegador** (LocalStorage).
 
 As atribuições específicas R1–R5 e alguns detalhes das capturas do Treino ainda precisam de confirmação. O portal não tem vínculo oficial com a desenvolvedora ou instituições policiais reais.
 
@@ -38,6 +38,7 @@ Verificação e build:
 
 ```bash
 npm run check
+npm test
 npm run build
 ```
 
@@ -68,11 +69,17 @@ src/
   main.tsx
   styles.css
   content/chapters.json
+  lib/catalog.ts
+  lib/tools.ts
   components/
     Academy.tsx
     EventDiagram.tsx
     Home.tsx
+    Events.tsx
+    EventCards.tsx
+    Tools.tsx
     Reveal.tsx
+tests/tools.test.mjs
 backend/
   main.py
   requirements.txt
@@ -84,3 +91,4 @@ backend/
 Logo definitiva, revisão integral das regras junto das capturas do jogo, material ilustrado complementar, testes de navegador e publicação final.
 
 **Desenvolvido por Belladonna ♡ · [Luna Fleur](https://lunafleur.com.br)**
+
