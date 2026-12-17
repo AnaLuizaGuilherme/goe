@@ -1,16 +1,86 @@
-# GOE Command Center
+# GOE Command Center — Academia GOE
 
-React + TypeScript + Node.js/Vite + Python/FastAPI. Sem login, banco ou PWA.
+Portal institucional independente da GOE, aliança do **Police Chief / Estado 166**, desenvolvido por **Belladonna** com créditos à [Luna Fleur Tecnologia & Marketing](https://lunafleur.com.br).
 
-## Frontend
-`npm install` e `npm run dev`. Validação: `npm run check`. Build: `npm run build`.
+## Escopo
 
-## Python
-`python -m venv .venv`, ative o ambiente, `pip install -r backend/requirements.txt`, `python -m uvicorn backend.main:app --port 8000`. Após o build, FastAPI serve dist e API. A interface usa JSON local e não depende da API.
+Site aberto, sem login, área de membros, banco de dados ou PWA. Inclui:
 
-## Hostinger
-Para hospedagem estática, publique o conteúdo de dist na raiz do subdomínio. Para FastAPI, use ambiente com suporte a Python/ASGI, como VPS. Rotas hash não exigem rewrite. Não publique node_modules ou .venv.
+- Home cinematográfica e responsiva, com emblema provisório feito em CSS;
+- Academia com **8 capítulos** e tópicos em páginas dedicadas;
+- Infográficos esquemáticos dos quatro eventos e do desenvolvimento;
+- Indicadores de leitura, checklist diário e calculadora de aceleradores;
+- Pesquisa de capítulos, regras vigentes do Estado 166 e FAQ;
+- Progressão e checklist salvos **somente neste navegador** (LocalStorage).
 
-Pendências: logo, imagens originais, revisão dos manuais, testes e deploy.
+As atribuições específicas R1–R5 e alguns detalhes das capturas do Treino ainda precisam de confirmação. O portal não tem vínculo oficial com a desenvolvedora ou instituições policiais reais.
 
-Belladonna / [Luna Fleur](https://lunafleur.com.br).
+## Tecnologias
+
+- **React 19 + TypeScript + React Router**;
+- **Node.js + Vite 6** para desenvolvimento e compilação;
+- **Python + FastAPI** para API opcional;
+- CSS responsivo e animações com suporte a movimento reduzido;
+- JSON estático em `src/content/chapters.json`.
+
+## Executar localmente
+
+Requer Node.js 22 ou versão compatível.
+
+```bash
+npm install
+npm run dev
+```
+
+Abra o endereço informado no terminal (geralmente `http://localhost:5173`).
+
+Verificação e build:
+
+```bash
+npm run check
+npm run build
+```
+
+O Vite gera **`dist/index.html`**. As URLs usam `/#/manual/1` para funcionar em hospedagem estática sem configuração de rewrite.
+
+## Backend Python (opcional)
+
+```bash
+python -m venv .venv
+# Ative o ambiente virtual no seu terminal.
+pip install -r backend/requirements.txt
+python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+```
+
+Endpoints: `/api/health` e `/api/chapters`. O frontend consome JSON local e não depende do backend para funcionar. Se `dist` estiver presente, FastAPI também pode servir o build gerado.
+
+## Publicar na Hostinger
+
+**Plano com hospedagem estática:** use `npm run build` e envie **o conteúdo de `dist/`** para a raiz do subdomínio (não a pasta `src/` nem o código TypeScript). Caso use GitHub Actions, o workflow disponibiliza o artefato `goe-dist` após um build bem-sucedido. Verifique o caminho do subdomínio e a existência de `index.html` na pasta publicada.
+
+**Plano com servidor Python:** FastAPI exige execução ASGI e infraestrutura compatível, como VPS. Node.js só é necessário para gerar o build do frontend; não é necessário mantê-lo em execução para servir o site estático.
+
+## Estrutura
+
+```text
+index.html
+src/
+  main.tsx
+  styles.css
+  content/chapters.json
+  components/
+    Academy.tsx
+    EventDiagram.tsx
+    Home.tsx
+    Reveal.tsx
+backend/
+  main.py
+  requirements.txt
+.github/workflows/validate.yml
+```
+
+## Próximas melhorias
+
+Logo definitiva, revisão integral das regras junto das capturas do jogo, material ilustrado complementar, testes de navegador e publicação final.
+
+**Desenvolvido por Belladonna ♡ · [Luna Fleur](https://lunafleur.com.br)**
