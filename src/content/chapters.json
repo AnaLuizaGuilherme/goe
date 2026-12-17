@@ -1,0 +1,270 @@
+[
+  {
+    "id": "1",
+    "title": "Integração e cultura",
+    "sections": [
+      {
+        "title": "Bem-vindo",
+        "body": "Somos uma comunidade de jogadores do Police Chief. Crescemos juntos, com respeito e colaboração."
+      },
+      {
+        "title": "Hierarquia",
+        "body": "R1 a R5 representam os níveis internos da aliança. Confirme as atribuições específicas com a liderança."
+      },
+      {
+        "title": "Participação ativa",
+        "body": "Entre diariamente quando possível, acompanhe avisos e participe das atividades. Não exigimos presença 24 horas."
+      },
+      {
+        "title": "Comunicação e convivência",
+        "body": "Respeite os colegas e mantenha o foco no evento durante sua realização."
+      },
+      {
+        "title": "Ausências",
+        "body": "Avise a liderança sobre períodos prolongados de inatividade."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Como ajudar a GOE",
+    "sections": [
+      {
+        "title": "Pesquisas",
+        "body": "Doe regularmente para desbloquear benefícios coletivos."
+      },
+      {
+        "title": "Ajuda aos aliados",
+        "body": "Use o botão de ajuda para reduzir o tempo das atividades dos membros."
+      },
+      {
+        "title": "Construções",
+        "body": "Colabore com as construções solicitadas pela liderança."
+      },
+      {
+        "title": "Mobilizações e eventos",
+        "body": "Participe conforme sua disponibilidade e capacidade. Seu poder não determina a importância da contribuição."
+      },
+      {
+        "title": "Responsabilidade coletiva",
+        "body": "Suas ações podem afetar toda a aliança. Acompanhe as orientações."
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Crescimento inteligente",
+    "sections": [
+      {
+        "title": "Gabinete",
+        "body": "Planeje os requisitos da próxima melhoria antes de gastar recursos."
+      },
+      {
+        "title": "Construções",
+        "body": "Mantenha as filas ocupadas e priorize requisitos de evolução."
+      },
+      {
+        "title": "Pesquisas",
+        "body": "Invista em melhorias permanentes de acordo com seus objetivos."
+      },
+      {
+        "title": "Policiais",
+        "body": "Mantenha as filas de treinamento ativas."
+      },
+      {
+        "title": "Heróis",
+        "body": "Distribua níveis, habilidades, equipamentos e fragmentos conforme sua equipe."
+      },
+      {
+        "title": "Recursos",
+        "body": "Colete regularmente e evite acumular recursos desnecessariamente expostos."
+      },
+      {
+        "title": "Aceleradores",
+        "body": "Confira estoque e prazo antes de aceitar missões. 7.200 minutos equivalem a cinco dias."
+      },
+      {
+        "title": "Diamantes",
+        "body": "Priorize benefícios duradouros e evite compras impulsivas."
+      },
+      {
+        "title": "Recompensas gratuitas",
+        "body": "Resgate presentes e missões disponíveis."
+      },
+      {
+        "title": "F2P",
+        "body": "Aproveite atividades gratuitas e mantenha uma rotina consistente."
+      },
+      {
+        "title": "Eventos",
+        "body": "Combine atividades que pontuem em mais de um evento quando as regras permitirem."
+      },
+      {
+        "title": "Proteção",
+        "body": "Confira escudos e regras vigentes do estado."
+      },
+      {
+        "title": "Erros comuns",
+        "body": "Evite filas ociosas, gastos impulsivos e evolução desequilibrada."
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Mobilização da Aliança",
+    "sections": [
+      {
+        "title": "Objetivo",
+        "body": "Complete missões individuais para somar pontos à aliança."
+      },
+      {
+        "title": "Requisitos",
+        "body": "Aliança com pelo menos 15 membros e Gabinete nível 10 ou superior."
+      },
+      {
+        "title": "Missões",
+        "body": "Existem missões exclusivas e públicas. Confira pontuação e multiplicadores."
+      },
+      {
+        "title": "Escolha",
+        "body": "Avalie estoque, prazo e dificuldade antes de aceitar."
+      },
+      {
+        "title": "Tentativas",
+        "body": "Abandonar uma missão não devolve a tentativa. O chefe pode atualizar missões exclusivas não aceitas; R4+ podem atualizar as públicas."
+      },
+      {
+        "title": "Permanência",
+        "body": "Trocar de aliança durante o evento elimina a participação."
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Treino da Aliança",
+    "sections": [
+      {
+        "title": "Participação",
+        "body": "Confira seleção de equipes e requisitos na tela do evento."
+      },
+      {
+        "title": "Campo",
+        "body": "Azul identifica aliados e vermelho identifica adversários no jogo."
+      },
+      {
+        "title": "Instalações",
+        "body": "Usina Nuclear e Controle de Energia geram pontos; Base de Emergência também gera pontos e Arsenal de Segurança concede bônus."
+      },
+      {
+        "title": "Pontuação",
+        "body": "Construções ocupadas produzem pontos continuamente."
+      },
+      {
+        "title": "Suprimentos",
+        "body": "Suprimentos dispersos podem surgir quando uma construção muda de ocupante; ambos os lados podem coletá-los."
+      },
+      {
+        "title": "Coleta",
+        "body": "Pontos de coleta aparecem periodicamente. Confira as duas remessas na interface."
+      },
+      {
+        "title": "Organização",
+        "body": "Siga as orientações da liderança e mantenha o chat focado no evento. Regras detalhadas do Reator e da divisão de pontos aguardam confirmação."
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Campeonato do Distrito",
+    "sections": [
+      {
+        "title": "Requisitos",
+        "body": "Gabinete nível 10, pertencer a uma aliança e pelo menos dez inscritos."
+      },
+      {
+        "title": "Inscrição",
+        "body": "Configure a equipe e escolha a rota. Não consome vagas de despacho e os policiais não morrem no evento."
+      },
+      {
+        "title": "Pareamento",
+        "body": "Seis alianças de ligas semelhantes disputam cinco rodadas."
+      },
+      {
+        "title": "Preparação",
+        "body": "R4+ e liderança podem reorganizar equipes antes de cada rodada."
+      },
+      {
+        "title": "Batalha",
+        "body": "Três rotas automáticas disputam bandeiras; equipes entram em ordem crescente de poder e cada equipe participa de até duas batalhas."
+      },
+      {
+        "title": "Pontuação",
+        "body": "Vitória vale três pontos; empate vale um para cada aliança. Desempate por bandeiras e depois adversários derrotados no jogo."
+      },
+      {
+        "title": "Ligas",
+        "body": "Entre as ligas exibidas estão Prata, Ouro, Diamante e Mestre."
+      },
+      {
+        "title": "Recompensas",
+        "body": "Inscritos recebem recompensas após confirmação da aliança, mesmo quando sua equipe não entra em campo. Sair após pareamento impede o recebimento."
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Operação Cofre de Armadilhas",
+    "sections": [
+      {
+        "title": "Objetivo",
+        "body": "Enfrente o Rei dos Ladrões no jogo durante 30 minutos; o dano coletivo influencia as recompensas."
+      },
+      {
+        "title": "Cofres",
+        "body": "Dois cofres independentes, sem abertura simultânea."
+      },
+      {
+        "title": "Organização",
+        "body": "Liderança e R4+ iniciam ou agendam. Se o responsável sair da aliança, a reserva automática é cancelada."
+      },
+      {
+        "title": "Recarga",
+        "body": "Participar de um cofre impede participação no outro até a recarga terminar às 00h do servidor no terceiro dia corrido a partir da participação."
+      },
+      {
+        "title": "Mobilizações",
+        "body": "Podem ocorrer várias simultaneamente no mesmo cofre, sem consumo de energia do chefe."
+      },
+      {
+        "title": "Doações",
+        "body": "Níveis e doações separados; excedentes não são acumulados. Após ambos fecharem, os níveis reiniciam."
+      },
+      {
+        "title": "Recompensas",
+        "body": "Distribuição após ambos fecharem. Sair durante o evento zera pontos individuais; sair antes do resultado impede recompensas."
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Preparação e encerramento",
+    "sections": [
+      {
+        "title": "Antes do evento",
+        "body": "Leia os requisitos, confira recursos e equipe, acompanhe avisos e confirme participação dentro do jogo."
+      },
+      {
+        "title": "Liderança",
+        "body": "R4 e R5 organizam atividades conforme as permissões e a estrutura interna."
+      },
+      {
+        "title": "Resumo",
+        "body": "Mobilização: missões. Treino: pontos. Campeonato: bandeiras. Cofre: dano acumulado."
+      },
+      {
+        "title": "Somos GOE",
+        "body": "Cada ajuda, doação e participação faz a diferença. Crescemos juntos, evoluímos juntos e conquistamos juntos."
+      }
+    ]
+  }
+]
