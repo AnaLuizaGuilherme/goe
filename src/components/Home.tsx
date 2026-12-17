@@ -14,7 +14,7 @@ export default function Home(){
    <div className="hero-copy">
     <div className="eyebrow"><span className="eyebrow-line"/> POLICE CHIEF / ESTADO 166 <span className="eyebrow-dot"/></div>
     <h1 id="home-title">A força de uma aliança está em <em>cada um de nós.</em></h1>
-    <p className="hero-subtitle">Boas-vindas à GOE. Aqui você aprende a evoluir, colaborar e participar de cada operação — do primeiro dia às grandes conquistas.</p>
+    <p className="hero-subtitle">Seja muito bem-vindo à nossa família GOE! Aqui ninguém precisa evoluir sozinho. Vamos aprender, dar risada, participar e conquistar juntos.</p>
     <div className="hero-buttons"><Link className="btn btn-gold" to="/manual/1">Iniciar formação <span aria-hidden="true">↗</span></Link><Link className="btn btn-outline" to="/eventos">Explorar eventos <span aria-hidden="true">↗</span></Link></div>
     <div className="hero-footnote"><span className="pulse-dot"/> CENTRAL DE ORIENTAÇÃO DA ALIANÇA <span className="hero-separator"/> LEITURA LIVRE</div>
    </div>
@@ -22,8 +22,8 @@ export default function Home(){
   </section>
   <section className="quote-band reveal" aria-label="Compromisso da GOE">
    <span className="section-index">NOSSA ESSÊNCIA</span>
-   <blockquote>Não exigimos que você seja o jogador mais forte ou que permaneça online 24 horas por dia. Esperamos compromisso, respeito e vontade de <strong>crescer junto.</strong></blockquote>
-   <span className="quote-signature">SOMOS GOE.</span>
+   <blockquote>Não queremos que você seja o jogador mais forte, gaste dinheiro ou viva dentro do jogo. Queremos que participe, ajude os colegas e tenha vontade de <strong>crescer junto.</strong></blockquote>
+   <span className="quote-signature">COM CARINHO, BELLA ♡ · SOMOS GOE.</span>
   </section>
   <section className="home-catalog reveal" aria-labelledby="academy-heading">
    <div className="section-heading"><div><span className="section-index">ACADEMIA GOE / {pad(academyChapters.length)} CAPÍTULOS</span><h2 id="academy-heading">Do primeiro acesso à <em>próxima conquista.</em></h2><p>Um manual organizado por etapas, com orientações práticas e regras do próprio jogo.</p></div><label className="catalog-search"><span>ENCONTRE UM ASSUNTO</span><input type="search" placeholder="Pesquisar capítulo ou tema..." value={search} onChange={e=>setSearch(e.target.value)}/></label></div>
