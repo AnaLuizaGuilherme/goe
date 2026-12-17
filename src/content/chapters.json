@@ -118,28 +118,64 @@
     "title": "Mobilização da Aliança",
     "sections": [
       {
-        "title": "Objetivo",
-        "body": "Complete missões individuais para somar pontos à aliança."
+        "title": "Apresentação",
+        "body": "Complete missões individuais para contribuir com a GOE."
+      },
+      {
+        "title": "Funcionamento",
+        "body": "A soma dos pontos individuais determina a pontuação coletiva."
       },
       {
         "title": "Requisitos",
         "body": "Aliança com pelo menos 15 membros e Gabinete nível 10 ou superior."
       },
       {
-        "title": "Missões",
-        "body": "Existem missões exclusivas e públicas. Confira pontuação e multiplicadores."
+        "title": "Missões exclusivas",
+        "body": "Missões individuais podem apresentar multiplicadores."
       },
       {
-        "title": "Escolha",
-        "body": "Avalie estoque, prazo e dificuldade antes de aceitar."
+        "title": "Missões públicas",
+        "body": "Disponíveis no painel coletivo."
+      },
+      {
+        "title": "Pontuação",
+        "body": "Exemplos das capturas: exclusivas 200% e 360 pontos, 120% e 180 pontos; públicas 210 e 450 pontos. Valores variáveis."
       },
       {
         "title": "Tentativas",
-        "body": "Abandonar uma missão não devolve a tentativa. O chefe pode atualizar missões exclusivas não aceitas; R4+ podem atualizar as públicas."
+        "body": "Aceitar consome uma tentativa; abandonar não a devolve."
       },
       {
-        "title": "Permanência",
-        "body": "Trocar de aliança durante o evento elimina a participação."
+        "title": "Atualização",
+        "body": "O chefe pode atualizar exclusivas não aceitas; R4+ podem atualizar públicas."
+      },
+      {
+        "title": "Escolha",
+        "body": "Orientação GOE: confira estoque, prazo, dificuldade e pontos."
+      },
+      {
+        "title": "Aceleradores",
+        "body": "7.200 minutos equivalem a 120 horas ou cinco dias. Confira os tipos elegíveis e use a calculadora."
+      },
+      {
+        "title": "Recursos",
+        "body": "Orientação GOE: reserve recursos antes de aceitar."
+      },
+      {
+        "title": "F2P",
+        "body": "Priorize missões compatíveis com seu estoque gratuito."
+      },
+      {
+        "title": "Contribuição",
+        "body": "Pontos pertencem à aliança do início do evento; trocar de aliança elimina a participação."
+      },
+      {
+        "title": "Erros comuns",
+        "body": "Evite aceitar tarefas inviáveis, abandonar missões e desperdiçar aceleradores."
+      },
+      {
+        "title": "Preparação",
+        "body": "Confira inventário, tentativas, prazo e atividades disponíveis."
       }
     ]
   },
@@ -148,32 +184,80 @@
     "title": "Treino da Aliança",
     "sections": [
       {
-        "title": "Participação",
-        "body": "Confira seleção de equipes e requisitos na tela do evento."
+        "title": "Apresentação",
+        "body": "Competição coletiva em mapa exclusivo do jogo."
       },
       {
-        "title": "Campo",
-        "body": "Azul identifica aliados e vermelho identifica adversários no jogo."
+        "title": "Funcionamento",
+        "body": "Acumule Pontos de Treino por instalações e coleta."
       },
       {
-        "title": "Instalações",
-        "body": "Usina Nuclear e Controle de Energia geram pontos; Base de Emergência também gera pontos e Arsenal de Segurança concede bônus."
+        "title": "Requisitos",
+        "body": "Mínimo de 15 combatentes; a captura mostra limite de 40 por equipe."
       },
       {
-        "title": "Pontuação",
-        "body": "Construções ocupadas produzem pontos continuamente."
+        "title": "Inscrição",
+        "body": "Confira equipe, período estimado e gerenciamento da batalha."
       },
       {
-        "title": "Suprimentos",
-        "body": "Suprimentos dispersos podem surgir quando uma construção muda de ocupante; ambos os lados podem coletá-los."
+        "title": "Campo de batalha",
+        "body": "Azul identifica aliados; vermelho identifica adversários."
       },
       {
-        "title": "Coleta",
-        "body": "Pontos de coleta aparecem periodicamente. Confira as duas remessas na interface."
+        "title": "Usina Nuclear",
+        "body": "Instalação central que gera continuamente muitos Pontos de Treino."
+      },
+      {
+        "title": "Controle de Energia",
+        "body": "Duas estações próximas à usina geram pontos."
+      },
+      {
+        "title": "Base de Emergência",
+        "body": "Gera Pontos de Treino."
+      },
+      {
+        "title": "Arsenal de Segurança",
+        "body": "Concede bônus de combate no jogo."
+      },
+      {
+        "title": "Reator",
+        "body": "Reduz um tempo relacionado ao evento; efeito completo pendente de confirmação."
+      },
+      {
+        "title": "Ocupação",
+        "body": "Instalações ocupadas produzem pontos continuamente."
+      },
+      {
+        "title": "Geração de pontos",
+        "body": "Após atingir o limite acumulado, 50% da produção contínua pertence ao ocupante. Destino dos demais 50% pendente de confirmação."
+      },
+      {
+        "title": "Suprimentos Dispersos",
+        "body": "Na mudança de ocupante, pontos excedentes podem virar suprimentos coletáveis por ambos os lados."
+      },
+      {
+        "title": "Pontos de Coleta",
+        "body": "Surgem periodicamente; o guia menciona duas remessas. Detalhes finais pendentes."
       },
       {
         "title": "Organização",
-        "body": "Siga as orientações da liderança e mantenha o chat focado no evento. Regras detalhadas do Reator e da divisão de pontos aguardam confirmação."
+        "body": "Orientação GOE: confirme participação com a liderança."
+      },
+      {
+        "title": "Comunicação",
+        "body": "Orientação GOE: mantenha o chat focado no evento."
+      },
+      {
+        "title": "Níveis de poder",
+        "body": "Todos podem contribuir conforme suas possibilidades."
+      },
+      {
+        "title": "Erros comuns",
+        "body": "Evite perder horários e ignorar avisos."
+      },
+      {
+        "title": "Preparação",
+        "body": "Confira equipe, inscrição, horário local e orientações."
       }
     ]
   },
@@ -182,36 +266,88 @@
     "title": "Campeonato do Distrito",
     "sections": [
       {
-        "title": "Requisitos",
-        "body": "Gabinete nível 10, pertencer a uma aliança e pelo menos dez inscritos."
+        "title": "Apresentação",
+        "body": "Campeonato entre alianças de ligas semelhantes."
       },
       {
-        "title": "Inscrição",
-        "body": "Configure a equipe e escolha a rota. Não consome vagas de despacho e os policiais não morrem no evento."
+        "title": "Requisitos",
+        "body": "Pertencer a uma aliança, Gabinete nível 10 ou superior e mínimo de dez inscritos."
+      },
+      {
+        "title": "Inscrição individual",
+        "body": "Cada jogador realiza sua inscrição."
+      },
+      {
+        "title": "Configuração",
+        "body": "Configure a equipe durante a inscrição."
+      },
+      {
+        "title": "Rotas",
+        "body": "Escolha uma das três rotas; limite de equipes depende da liga, com prioridade para maior poder."
+      },
+      {
+        "title": "Confirmação",
+        "body": "Após confirmação da aliança, inscritos recebem recompensas mesmo sem entrar em campo; inscrições insuficientes desqualificam."
       },
       {
         "title": "Pareamento",
-        "body": "Seis alianças de ligas semelhantes disputam cinco rodadas."
+        "body": "Seis alianças de ligas semelhantes formam um grupo aleatório; a aliança confirmada não pode ser dissolvida até o fim."
+      },
+      {
+        "title": "Rodadas",
+        "body": "Cada aliança enfrenta as outras cinco."
       },
       {
         "title": "Preparação",
-        "body": "R4+ e liderança podem reorganizar equipes antes de cada rodada."
+        "body": "A liderança pode reorganizar equipes antes de cada rodada."
       },
       {
-        "title": "Batalha",
-        "body": "Três rotas automáticas disputam bandeiras; equipes entram em ordem crescente de poder e cada equipe participa de até duas batalhas."
+        "title": "Permissões",
+        "body": "Líder e R4+ podem trocar globalmente as três rotas ou mover equipes individuais."
+      },
+      {
+        "title": "Batalhas automáticas",
+        "body": "Não ocupam vagas de despacho e policiais não morrem no campeonato."
+      },
+      {
+        "title": "Ordem das equipes",
+        "body": "Entram alternadamente da menor força; vencedora segue com forças restantes, até duas batalhas por equipe."
+      },
+      {
+        "title": "Bandeiras",
+        "body": "Cada rota tem uma bandeira; vence a rota quem derrotar todas as equipes adversárias."
       },
       {
         "title": "Pontuação",
-        "body": "Vitória vale três pontos; empate vale um para cada aliança. Desempate por bandeiras e depois adversários derrotados no jogo."
+        "body": "Mais bandeiras: três pontos; empate: um para cada aliança."
+      },
+      {
+        "title": "Desempate",
+        "body": "Pontos, depois bandeiras e finalmente adversários derrotados no jogo."
       },
       {
         "title": "Ligas",
-        "body": "Entre as ligas exibidas estão Prata, Ouro, Diamante e Mestre."
+        "body": "Capturas mostram Prata, Ouro, Diamante e Mestre."
+      },
+      {
+        "title": "Progressão",
+        "body": "Estrelas conforme colocação; critérios completos de promoção e rebaixamento pendentes."
       },
       {
         "title": "Recompensas",
-        "body": "Inscritos recebem recompensas após confirmação da aliança, mesmo quando sua equipe não entra em campo. Sair após pareamento impede o recebimento."
+        "body": "Exemplos: Prata 1º/2º: 26/22 aceleradores de 5 min, 335/295 itens e 14.300/11.400 unidades; Ouro: 35/30, 455/395 e 16.700/13.300; Diamante: 47/41, 615/535 e 20.200/16.200. Nomes dos outros itens e tabela integral pendentes. Mestre apresenta recompensas de honra."
+      },
+      {
+        "title": "Permanência",
+        "body": "Sair após pareamento elimina recompensas, mesmo que a equipe continue."
+      },
+      {
+        "title": "Erros comuns",
+        "body": "Não esqueça inscrição, configuração ou permanência."
+      },
+      {
+        "title": "Preparação",
+        "body": "Confira inscrição, equipe, rota e avisos."
       }
     ]
   },
@@ -220,32 +356,108 @@
     "title": "Operação Cofre de Armadilhas",
     "sections": [
       {
-        "title": "Objetivo",
-        "body": "Enfrente o Rei dos Ladrões no jogo durante 30 minutos; o dano coletivo influencia as recompensas."
+        "title": "Apresentação",
+        "body": "Evento coletivo de materiais e recompensas."
       },
       {
-        "title": "Cofres",
-        "body": "Dois cofres independentes, sem abertura simultânea."
+        "title": "Rei dos Ladrões",
+        "body": "Personagem enfrentado durante a operação no jogo."
       },
       {
-        "title": "Organização",
-        "body": "Liderança e R4+ iniciam ou agendam. Se o responsável sair da aliança, a reserva automática é cancelada."
+        "title": "Objetivos",
+        "body": "Maior dano coletivo gera maiores recompensas."
       },
       {
-        "title": "Recarga",
-        "body": "Participar de um cofre impede participação no outro até a recarga terminar às 00h do servidor no terceiro dia corrido a partir da participação."
+        "title": "Dois cofres",
+        "body": "Fortalecimento, resultados e classificações independentes."
       },
       {
-        "title": "Mobilizações",
-        "body": "Podem ocorrer várias simultaneamente no mesmo cofre, sem consumo de energia do chefe."
+        "title": "Duração",
+        "body": "Cada operação dura 30 minutos."
+      },
+      {
+        "title": "Agendamento",
+        "body": "Cofres não podem abrir simultaneamente nem ter horários sobrepostos."
+      },
+      {
+        "title": "Permissões",
+        "body": "Líder e R4+ iniciam ou agendam cofres; se responsável pela reserva automática sair, ela é cancelada."
+      },
+      {
+        "title": "Recarga individual",
+        "body": "Participar de um cofre bloqueia o outro até 00h do servidor no terceiro dia corrido contado da participação. Confira o contador do jogo."
+      },
+      {
+        "title": "Mobilizações simultâneas",
+        "body": "O jogo permite várias mobilizações simultâneas no mesmo cofre, sem limite; siga o protocolo GOE."
+      },
+      {
+        "title": "Energia",
+        "body": "Mobilizações contra o Rei dos Ladrões não consomem Energia do Chefe."
       },
       {
         "title": "Doações",
-        "body": "Níveis e doações separados; excedentes não são acumulados. Após ambos fecharem, os níveis reiniciam."
+        "body": "Doações separadas para cada cofre."
+      },
+      {
+        "title": "Fortalecimento",
+        "body": "Cada cofre possui nível próprio."
+      },
+      {
+        "title": "Reinicialização",
+        "body": "Após ambos fecharem, níveis reiniciam; excedentes do máximo não acumulam."
+      },
+      {
+        "title": "Pontuação individual",
+        "body": "Pontos de Dano determinam recompensas individuais."
+      },
+      {
+        "title": "Dano coletivo",
+        "body": "Dano total influencia recompensas."
+      },
+      {
+        "title": "Classificação",
+        "body": "Resultados e ranking calculados separadamente."
       },
       {
         "title": "Recompensas",
-        "body": "Distribuição após ambos fecharem. Sair durante o evento zera pontos individuais; sair antes do resultado impede recompensas."
+        "body": "Distribuição após ambos fecharem; processamento pode atrasar."
+      },
+      {
+        "title": "Saída da aliança",
+        "body": "Sair durante o evento zera pontos individuais mesmo se retornar; sair antes dos resultados impede recompensas."
+      },
+      {
+        "title": "Erros comuns",
+        "body": "Evite ignorar recarga, doar excedentes e sair antes da distribuição."
+      },
+      {
+        "title": "Preparação",
+        "body": "Confira horário, disponibilidade, avisos e fortalecimento."
+      },
+      {
+        "title": "GOE — Líderes selecionados",
+        "body": "Nos primeiros 24 minutos, somente líderes previamente selecionados puxam mobilizações. Entre nas mobilizações deles para pontuar mais."
+      },
+      {
+        "title": "GOE — Heróis prioritários",
+        "body": "Separe Vixen, Seah e Hikari: um em cada mobilização, completando com outros heróis. Nunca use os três juntos."
+      },
+      {
+        "title": "GOE — Equilibrar tropas",
+        "body": "Use o botão Equilibrar para dividir as tropas entre mobilizações."
+      },
+      {
+        "title": "GOE — Últimos seis minutos",
+        "body": "Somente quando restarem seis minutos todos podem puxar mobilizações. Antes disso, apenas os líderes selecionados."
+      },
+      {
+        "title": "GOE — Exclusividade dos cofres",
+        "body": "Quem participa do Cofre 1 não participa do Cofre 2 durante a recarga, e vice-versa."
+      },
+      {
+        "title": "GOE — Checklist operacional",
+        "body": "Confira cofre e líderes; separe Vixen, Seah e Hikari; complete equipes; equilibre tropas; entre nas mobilizações dos líderes; aguarde os últimos seis minutos para puxar; permaneça até receber recompensas."
       }
     ]
   },
