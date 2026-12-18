@@ -25,6 +25,15 @@ export default function Home(){
    <blockquote>Não queremos que você seja o jogador mais forte, gaste dinheiro ou viva dentro do jogo. Queremos que participe, ajude os colegas e tenha vontade de <strong>crescer junto.</strong></blockquote>
    <span className="quote-signature">COM CARINHO, BELLA ♡ · SOMOS GOE.</span>
   </section>
+  <section className="home-catalog reveal" id="sobre-a-goe" aria-labelledby="alliance-heading">
+   <div className="section-heading"><div><span className="section-index">CONHEÇA A GOE / ESTADO 166</span><h2 id="alliance-heading">Aqui, todo mundo <em>tem voz.</em></h2><p>Somos uma aliança de jogadores de Police Chief que acredita em democracia, participação e crescimento coletivo. Na GOE, você não é apenas mais um nome na lista de membros: faz parte das nossas decisões e conquistas.</p></div><Link className="btn btn-outline" to="/manual/1">Conheça nossa cultura ↗</Link></div>
+   <div className="chapter-grid">
+    <article className="chapter-card"><h3>100% democrática</h3><p>R4 e R5 organizam e ajudam, mas não decidem sozinhos. Todos os membros podem propor ideias, compartilhar opiniões e votar. As decisões coletivas são tomadas em conjunto.</p></article>
+    <article className="chapter-card"><h3>Território e evolução</h3><p>Nosso território no jogo é amplo, com bandeiras espalhadas pela metade superior do mapa e espaço para continuar crescendo. Cada nova conquista é fruto do esforço de toda a aliança.</p></article>
+    <article className="chapter-card"><h3>Ajuda de verdade</h3><p>Compartilhamos conhecimento, ajudamos os aliados, contribuímos com pesquisas e participamos dos eventos. Temos nosso próprio site com manuais de eventos e ferramentas para ninguém ficar perdido.</p></article>
+    <article className="chapter-card"><h3>Atividade e diversão</h3><p>Queremos membros participativos, não apenas números. Respeitamos a vida real, mas adoramos jogar juntos, conversar, dar risada e, claro, voltar aos nossos famosos churrascos diários! 😈</p></article>
+   </div>
+  </section>
   <section className="home-catalog reveal" aria-labelledby="academy-heading">
    <div className="section-heading"><div><span className="section-index">ACADEMIA GOE / {pad(academyChapters.length)} CAPÍTULOS</span><h2 id="academy-heading">Do primeiro acesso à <em>próxima conquista.</em></h2><p>Um manual organizado por etapas, com orientações práticas e regras do próprio jogo.</p></div><label className="catalog-search"><span>ENCONTRE UM ASSUNTO</span><input type="search" placeholder="Pesquisar capítulo ou tema..." value={search} onChange={e=>setSearch(e.target.value)}/></label></div>
    <div className="chapter-grid">{visible.map(c=><Link to={chapterPath(c.id)} className="chapter-card" key={c.id}><span className="card-top"><span className="card-no">{pad(academyChapters.indexOf(c)+1)}</span><span className="card-tag">{badges[Number(c.id)-1]}</span></span><h3>{c.title}</h3><p>{c.sections.length} temas para aprender</p><span className="card-bottom"><span>ABRIR CAPÍTULO</span><span aria-hidden="true">↗</span></span></Link>)}</div>
