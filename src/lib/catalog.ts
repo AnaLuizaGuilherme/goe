@@ -1,6 +1,6 @@
 import chapters from '../content/chapters.json';
 
-export const eventIds = ['4', '5', '6', '7'] as const;
+export const eventIds = ['4', '5', '6', '7', '9'] as const;
 export const isEvent = (id: string) => (eventIds as readonly string[]).includes(id);
 export const academyChapters = chapters.filter(chapter => !isEvent(chapter.id));
 export const eventChapters = chapters.filter(chapter => isEvent(chapter.id));

@@ -286,5 +286,35 @@
         "body": "Cada ajuda, doação e participação faz a diferença. Crescemos juntos, evoluímos juntos e conquistamos juntos."
       }
     ]
+  },
+  {
+    "id": "9",
+    "title": "Disputa da Prisão",
+    "sections": [
+      {
+        "title": "Apresentação e funcionamento",
+        "body": "A Disputa da Prisão é um evento de temporada de Police Chief, em que as alianças inscritas disputam o controle das prisões virtuais do estado e acumulam pontos para o ranking da temporada. Cada temporada tem oito fases. A tela do evento informa a fase atual, o contador, as inscrições e a aliança que está no controle. No jogo, abra Eventos, selecione Disputa da Prisão e consulte o botão de regulamento e as recompensas. Na fase de disputa, o personagem Mafioso é o primeiro objetivo para obter a recompensa de eliminação. A conquista de controle é uma etapa separada, explicada no módulo de controle."
+      },
+      {
+        "title": "Inscrição e elegibilidade",
+        "body": "Durante a fase de inscrição, o líder ou membros R4+ podem registrar manualmente uma Prisão-Padrão e uma Prisão-Máxima, desde que a máxima esteja desbloqueada. Devem selecionar três das cinco opções de horário oferecidas pelo jogo. A opção mais escolhida pelas alianças do estado define o horário final. Na GOE, converse e vote sobre as opções antes da inscrição feita por quem tem permissão. Se uma aliança obteve o direito de ocupação no ciclo anterior, ela entra automaticamente na disputa da mesma prisão no ciclo seguinte. Essa inscrição automática não consome as vagas manuais. Os chefes que pertenciam à aliança às 00h do servidor no dia da disputa podem participar. Se saírem, poderão participar novamente ao voltar à aliança de origem indicada no regulamento; entrar em uma nova aliança não permite continuar a participação. Confirme sua elegibilidade e o horário final na tela do jogo."
+      },
+      {
+        "title": "Disputa e regras de controle",
+        "body": "A fase de disputa dura duas horas. Os membros elegíveis da aliança inscrita podem participar com suas equipes dentro do evento. A regra de vitória considera 30 minutos consecutivos de ocupação virtual da prisão; ao atingir esse tempo, a aliança assume o controle total. Se nenhuma aliança atingir 30 minutos consecutivos antes do encerramento da disputa, a última aliança que ocupou a prisão obtém o controle. Não confunda a recompensa de eliminação do Mafioso com a recompensa de controle. Consulte os indicadores do jogo e acompanhe os avisos da GOE."
+      },
+      {
+        "title": "Ferimentos dos policiais no jogo",
+        "body": "O regulamento informa que confrontos com o personagem Mafioso registram 30% de policiais virtuais como Feridos Graves. Nas batalhas do evento contra equipes de chefes de outra aliança, a taxa informada é 35%, tanto no ataque quanto na defesa. São percentuais da mecânica do jogo, não estimativas de ferimentos reais. Confira a capacidade e os recursos de recuperação indicados pelo jogo e suas condições antes de participar. O regulamento apresentado não detalha a fórmula de cálculo nem o limite de feridos; acompanhe os relatórios e a interface."
+      },
+      {
+        "title": "Pontuação e classificação da temporada",
+        "body": "Cada temporada é formada por oito fases. O controle de uma Prisão-Padrão rende um ponto de temporada; o controle de uma Prisão-Máxima rende dois pontos. Por exemplo, se uma aliança registra dois controles de Prisão-Padrão e um de Prisão-Máxima, soma quatro pontos de temporada. O ranking da aliança é definido pelos pontos acumulados, e seus membros podem receber recompensas de acordo com a classificação final. O simulador abaixo calcula apenas os pontos correspondentes aos controles informados, sem prever ranking, disponibilidade de prisões ou desempates."
+      },
+      {
+        "title": "Recompensas e distribuição",
+        "body": "A aliança que derrota os Mafiosos pode obter recompensas de vitória em três categorias: recompensa de participação para os membros que participaram da batalha, recompensa de membro para todos os membros da aliança e recompensas distribuíveis. As distribuíveis são entregues pelo líder ou por membros R4+ aos demais membros. A recompensa de controle é associada à conquista da prisão. As recompensas de resultados da aliança são entregues apenas aos membros que pertencem à aliança no momento dos resultados. A liderança deve conferir e concluir a distribuição dentro do prazo exibido no jogo; após o vencimento não é possível continuar distribuindo. As recompensas da temporada dependem da posição no ranking. Confira a aba Recompensa para verificar os itens e valores da edição atual. GOE: combine os critérios de distribuição de forma transparente e respeite as decisões coletivas."
+      }
+    ]
   }
 ]

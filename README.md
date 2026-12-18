@@ -7,8 +7,8 @@ Portal institucional independente da GOE, aliança do **Police Chief / Estado 16
 Site aberto, sem login, área de membros, banco de dados ou PWA. Inclui:
 
 - Home cinematográfica e responsiva, com emblema provisório feito em CSS;
-- Academia com **4 capítulos** de formação e **4 manuais de eventos** em uma biblioteca separada;
-- Infográficos esquemáticos dos quatro eventos e do desenvolvimento;
+- Academia com **4 capítulos** de formação e **5 manuais de eventos** em uma biblioteca separada;
+- Infográficos esquemáticos dos cinco eventos e do desenvolvimento;
 - Indicadores de leitura, rotina diária dentro do manual, calculadora de aceleradores e conversor de fusos;
 - Pesquisa de capítulos, regras vigentes do Estado 166 e FAQ;
 - Progressão salva **somente neste navegador** (LocalStorage).
